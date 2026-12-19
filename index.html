@@ -1,152 +1,107 @@
 <!doctype html>
 <html lang="tr">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Kastenblox32 — Markanızı dijital dünyada zirveye taşıyan premium web tasarım hizmetleri.">
-  <title>Kastenblox32 — Lüks Dijital Tasarım</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kastenblox32 — Lüks Web Tasarım</title>
+<meta name="description" content="Markanız için özel, lüks ve hızlı web siteleri tasarlıyoruz. Hazır paketler ve özel tasarım.">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Manrope:wght@300;400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--gold:#d4af37;--gold2:#f6e27a;--gold3:#8a6d1d;--bg:#070707}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:#f3ecd8;font-family:Manrope,Arial,sans-serif;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+.gold{background:linear-gradient(90deg,var(--gold3),var(--gold2),var(--gold),var(--gold2),var(--gold3));background-size:250% auto;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 6s linear infinite}
+@keyframes shine{to{background-position:250% center}}
+nav{position:fixed;top:0;width:100%;height:76px;padding:0 6%;display:flex;align-items:center;justify-content:space-between;background:#070707d9;backdrop-filter:blur(14px);border-bottom:1px solid #d4af3730;z-index:10}
+.logo{font-family:Cinzel,serif;font-weight:700;font-size:22px;letter-spacing:4px}
+.links{display:flex;gap:30px;font-size:13px;letter-spacing:2px;text-transform:uppercase;color:#bdb393}
+.links a:hover{color:var(--gold2)}
+.btn{display:inline-block;padding:15px 30px;border:1px solid var(--gold);color:var(--gold2);font-weight:800;letter-spacing:2px;font-size:13px;text-transform:uppercase;transition:.3s;cursor:pointer;background:transparent}
+.btn:hover{background:var(--gold);color:#000;box-shadow:0 0 35px #d4af3766}
+.btn.solid{background:linear-gradient(135deg,var(--gold2),var(--gold),var(--gold3));color:#000;border:0}
+.hero{min-height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:130px 6% 80px;position:relative;background:radial-gradient(circle at 50% 30%,#d4af3724,transparent 55%),radial-gradient(circle at 85% 90%,#d4af3714,transparent 40%)}
+.tag{color:var(--gold);letter-spacing:8px;font-size:12px;font-weight:800}
+h1{font-family:Cinzel,serif;font-size:clamp(46px,9vw,128px);line-height:1;margin:26px 0;letter-spacing:2px}
+.hero p{max-width:640px;color:#b8ae92;font-size:18px;line-height:1.8}
+.acts{display:flex;gap:16px;margin-top:40px;flex-wrap:wrap;justify-content:center}
+.stats{display:flex;gap:60px;margin-top:70px;flex-wrap:wrap;justify-content:center}
+.stats b{display:block;font-family:Cinzel,serif;font-size:40px}.stats span{font-size:12px;letter-spacing:3px;color:#9d9378}
+section{padding:110px 6%}
+.head{text-align:center;margin-bottom:60px}
+.head h2{font-family:Cinzel,serif;font-size:clamp(34px,5vw,64px);margin:14px 0}
+.line{width:90px;height:2px;margin:0 auto;background:linear-gradient(90deg,transparent,var(--gold),transparent)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:22px}
+.card{padding:42px 34px;border:1px solid #d4af3730;background:linear-gradient(160deg,#141109,#0a0a0a);transition:.4s;position:relative}
+.card:hover{transform:translateY(-12px);border-color:var(--gold);box-shadow:0 20px 60px #d4af3720}
+.card i{font-style:normal;font-size:34px;color:var(--gold)}
+.card h3{font-family:Cinzel,serif;font-size:24px;margin:22px 0 12px}.card p{color:#a69c82;line-height:1.7;margin:0}
+.price{display:flex;flex-direction:column}
+.price.feat{border-color:var(--gold);background:linear-gradient(160deg,#241c07,#0b0a06);transform:scale(1.04)}
+.price .ribbon{position:absolute;top:-14px;left:50%;transform:translateX(-50%);background:var(--gold);color:#000;font-size:11px;font-weight:800;letter-spacing:2px;padding:6px 16px}
+.cost{font-family:Cinzel,serif;font-size:46px;margin:6px 0 20px}.cost small{font-size:14px;color:#9d9378;font-family:Manrope}
+.price ul{list-style:none;padding:0;margin:0 0 30px;flex:1}
+.price li{padding:11px 0;border-bottom:1px solid #ffffff0d;color:#c9bfa2}.price li:before{content:"✦ ";color:var(--gold)}
+.price .btn{text-align:center}
+.steps{counter-reset:s}.steps .card:before{counter-increment:s;content:"0" counter(s);font-family:Cinzel,serif;font-size:54px;color:#d4af3730}
+.cta{text-align:center;background:radial-gradient(circle at 50% 50%,#d4af3722,transparent 60%);border-top:1px solid #d4af3730}
+.cta h2{font-family:Cinzel,serif;font-size:clamp(36px,6vw,80px);margin:20px 0}
+.cta p{color:#b8ae92;max-width:560px;margin:0 auto 40px;line-height:1.8}
+footer{padding:36px 6%;display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px;border-top:1px solid #d4af3725;color:#7d745e;font-size:13px}
+.rv{opacity:0;transform:translateY(40px);transition:1s}.rv.on{opacity:1;transform:none}
+@media(max-width:800px){.links{display:none}.price.feat{transform:none}}
+</style>
 </head>
 <body>
-  <header class="nav" id="ust">
-    <a class="brand" href="#ust" aria-label="Ana sayfa">KASTENBLOX<span>32</span></a>
-    <nav class="menu" aria-label="Ana menü">
-      <a href="#hizmetler">Hizmetler</a>
-      <a href="#projeler">Projeler</a>
-      <a href="#paketler">Paketler</a>
-      <a href="#iletisim">İletişim</a>
-    </nav>
-    <a class="nav-cta" href="#paketler">Paketleri İncele</a>
-  </header>
+<nav><a class="logo gold" href="#">KASTENBLOX32</a>
+<div class="links"><a href="#hizmetler">Hizmetler</a><a href="#paketler">Paketler</a><a href="#surec">Süreç</a><a href="#iletisim">İletişim</a></div>
+<a class="btn" href="#paketler">Satın Al</a></nav>
 
-  <main>
-    <section class="hero">
-      <div class="hero-noise"></div>
-      <div class="hero-content">
-        <p class="kicker"><span></span> Dijital dünyada fark yaratın</p>
-        <h1>Markanızı<br><em>bir eser</em> gibi tasarlıyoruz.</h1>
-        <p class="hero-text">Kastenblox32, sıradanlığa yer vermeyen; lüks, hızlı ve satış odaklı dijital deneyimler yaratır.</p>
-        <div class="hero-actions">
-          <a class="btn btn-gold" href="#paketler">Projenizi Başlatın <b>↗</b></a>
-          <a class="text-link" href="#projeler">Çalışmalarımızı Keşfet <b>↓</b></a>
-        </div>
-      </div>
-      <div class="hero-art" aria-hidden="true">
-        <div class="orb"></div>
-        <div class="monogram">KB</div>
-        <div class="edition">ÖZEL<br>EDİSYON</div>
-      </div>
-    </section>
+<header class="hero">
+<div class="tag">LÜKS WEB TASARIM ATÖLYESİ</div>
+<h1><span class="gold">Markanıza<br>Altın Dokunuş</span></h1>
+<p>Kastenblox32; işletmeniz için özel tasarlanmış, hızlı ve gösterişli web siteleri üretir. Hazır paketlerle hemen sahip olun.</p>
+<div class="acts"><a class="btn solid" href="#paketler">Paketleri Gör</a><a class="btn" href="https://discord.com/users/1513581635851784414" target="_blank" rel="noopener">Discord'dan Yaz</a></div>
+<div class="stats"><div><b class="gold">50+</b><span>MUTLU MÜŞTERİ</span></div><div><b class="gold">72 Saat</b><span>TESLİMAT</span></div><div><b class="gold">%100</b><span>MOBİL UYUMLU</span></div></div>
+</header>
 
-    <section class="trust-strip" aria-label="Hizmet özellikleri">
-      <span>ÖZEL TASARIM</span><i>✦</i>
-      <span>YÜKSEK PERFORMANS</span><i>✦</i>
-      <span>MOBİL UYUMLULUK</span><i>✦</i>
-      <span>KESİNTİSİZ DESTEK</span>
-    </section>
+<section id="hizmetler"><div class="head rv"><div class="tag">HİZMETLER</div><h2 class="gold">Neler Yapıyoruz?</h2><div class="line"></div></div>
+<div class="grid">
+<div class="card rv"><i>♛</i><h3>Kurumsal Web Sitesi</h3><p>Firmanızı prestijli ve güven veren bir tasarımla internete taşıyoruz.</p></div>
+<div class="card rv"><i>◈</i><h3>E-Ticaret</h3><p>Satış odaklı, hızlı ve güvenli premium online mağazalar.</p></div>
+<div class="card rv"><i>✧</i><h3>Kişisel Portfolyo</h3><p>Kendinizi en iyi şekilde tanıtan şık ve etkileyici sayfalar.</p></div>
+<div class="card rv"><i>❖</i><h3>Marka Kimliği</h3><p>Logo, renk paleti ve tutarlı dijital görünüm tasarımı.</p></div>
+</div></section>
 
-    <section class="services section" id="hizmetler">
-      <div class="section-heading">
-        <p class="kicker"><span></span> Hizmetlerimiz</p>
-        <h2>İhtiyacınız olan<br><em>en seçkin çözümler.</em></h2>
-      </div>
-      <div class="service-grid">
-        <article class="service-card">
-          <small>01</small>
-          <div class="service-icon">◇</div>
-          <h3>Kurumsal Web Tasarımı</h3>
-          <p>Markanızın prestijini yansıtan, hızlı ve akılda kalan dijital varlıklar.</p>
-          <a href="#iletisim">Detayları İncele <span>↗</span></a>
-        </article>
-        <article class="service-card featured">
-          <small>02</small>
-          <div class="service-icon">▱</div>
-          <h3>Premium E-Ticaret</h3>
-          <p>Güçlü vitrin ve kusursuz ödeme akışıyla satışları artıran mağazalar.</p>
-          <a href="#iletisim">Detayları İncele <span>↗</span></a>
-        </article>
-        <article class="service-card">
-          <small>03</small>
-          <div class="service-icon">◈</div>
-          <h3>Marka Kimliği</h3>
-          <p>Logo, renk, tipografi ve dijital dilin oluşturduğu eksiksiz bir marka sistemi.</p>
-          <a href="#iletisim">Detayları İncele <span>↗</span></a>
-        </article>
-      </div>
-    </section>
+<section id="paketler"><div class="head rv"><div class="tag">ÜCRETLİ SİTE SATIŞI</div><h2 class="gold">Paketler</h2><div class="line"></div></div>
+<div class="grid">
+<div class="card price rv"><h3>Başlangıç</h3><div class="cost gold">₺1.500<small> / tek seferlik</small></div>
+<ul><li>Tek sayfa tasarım</li><li>Mobil uyumluluk</li><li>İletişim butonu</li><li>3 gün teslimat</li></ul>
+<a class="btn" href="https://discord.com/users/1513581635851784414" target="_blank" rel="noopener">Satın Al</a></div>
+<div class="card price feat rv"><span class="ribbon">EN ÇOK TERCİH EDİLEN</span><h3>Profesyonel</h3><div class="cost gold">₺3.500<small> / tek seferlik</small></div>
+<ul><li>Çok sayfalı site</li><li>Özel animasyonlar</li><li>SEO altyapısı</li><li>Alan adı yönlendirme</li><li>30 gün destek</li></ul>
+<a class="btn solid" href="https://discord.com/users/1513581635851784414" target="_blank" rel="noopener">Satın Al</a></div>
+<div class="card price rv"><h3>Elit</h3><div class="cost gold">₺7.500<small> / tek seferlik</small></div>
+<ul><li>%100 özel tasarım</li><li>E-ticaret / özel yazılım</li><li>Marka kimliği</li><li>1 yıl öncelikli destek</li></ul>
+<a class="btn" href="https://discord.com/users/1513581635851784414" target="_blank" rel="noopener">Satın Al</a></div>
+</div></section>
 
-    <section class="projects section" id="projeler">
-      <div class="section-heading split">
-        <div><p class="kicker"><span></span> Seçilmiş işler</p><h2>Yaratılan<br><em>farklı dünyalar.</em></h2></div>
-        <p>Her proje; marka hedefleri, estetik anlayış ve ölçülebilir sonuçlarla tasarlanır.</p>
-      </div>
-      <div class="project-grid">
-        <article class="project project-one">
-          <div class="project-label">Moda &amp; Yaşam</div>
-          <div class="project-mark">NOIR</div>
-          <div class="project-info"><h3>NOIR Maison</h3><span>Kurumsal Site</span></div>
-        </article>
-        <article class="project project-two">
-          <div class="project-label">Gayrimenkul</div>
-          <div class="project-mark">AUREA</div>
-          <div class="project-info"><h3>Aurea Estates</h3><span>Premium Tanıtım</span></div>
-        </article>
-      </div>
-    </section>
+<section id="surec"><div class="head rv"><div class="tag">SÜREÇ</div><h2 class="gold">Nasıl Çalışıyoruz?</h2><div class="line"></div></div>
+<div class="grid steps">
+<div class="card rv"><h3>Görüşme</h3><p>Discord üzerinden ihtiyacınızı ve paketinizi belirleriz.</p></div>
+<div class="card rv"><h3>Tasarım</h3><p>Markanıza özel siyah-altın veya istediğiniz tarzda tasarlarız.</p></div>
+<div class="card rv"><h3>Teslimat</h3><p>Sitenizi yayına alır ve tüm dosyaları teslim ederiz.</p></div>
+</div></section>
 
-    <section class="pricing section" id="paketler">
-      <div class="section-heading centered">
-        <p class="kicker"><span></span> Paketler</p>
-        <h2>İhtiyacınıza uygun<br><em>doğru yatırımı seçin.</em></h2>
-      </div>
-      <div class="price-grid">
-        <article class="price-card">
-          <div class="package-name"><span>01</span><h3>Essential</h3></div>
-          <p class="package-copy">Yeni başlayan markalar için etkileyici bir giriş.</p>
-          <div class="price"><small>₺</small>—<span>başlangıç</span></div>
-          <ul><li>Tek sayfalı özel tasarım</li><li>Mobil uyum</li><li>İletişim entegrasyonu</li><li>Temel SEO kurulumu</li></ul>
-          <a class="package-btn" href="#iletisim">Teklif Alın <b>↗</b></a>
-        </article>
-        <article class="price-card popular">
-          <div class="popular-tag">EN ÇOK TERCİH EDİLEN</div>
-          <div class="package-name"><span>02</span><h3>Signature</h3></div>
-          <p class="package-copy">Büyümeye hazır markalar için eksiksiz çözüm.</p>
-          <div class="price"><small>₺</small>—<span>başlangıç</span></div>
-          <ul><li>Çok sayfalı premium tasarım</li><li>Özel animasyonlar</li><li>Gelişmiş SEO</li><li>30 gün destek</li></ul>
-          <a class="package-btn gold" href="#iletisim">Teklif Alın <b>↗</b></a>
-        </article>
-        <article class="price-card">
-          <div class="package-name"><span>03</span><h3>Atelier</h3></div>
-          <p class="package-copy">Eşsiz ve tamamen size özel dijital deneyim.</p>
-          <div class="price"><small>₺</small>Özel<span>proje bazlı</span></div>
-          <ul><li>Tamamen özel tasarım</li><li>E-ticaret veya özel sistem</li><li>Performans optimizasyonu</li><li>1 yıl öncelikli destek</li></ul>
-          <a class="package-btn" href="#iletisim">Teklif Alın <b>↗</b></a>
-        </article>
-      </div>
-    </section>
+<section class="cta" id="iletisim"><div class="tag">İLETİŞİM</div><h2 class="gold">Hayalinizdeki Siteyi Kuralım</h2>
+<p>Sipariş ve sorularınız için Discord üzerinden bize doğrudan ulaşın. Kullanıcı adı: <b>forger_s</b></p>
+<a class="btn solid" href="https://discord.com/users/1513581635851784414" target="_blank" rel="noopener">Discord'dan Ulaş</a></section>
 
-    <section class="contact section" id="iletisim">
-      <div>
-        <p class="kicker"><span></span> Birlikte çalışalım</p>
-        <h2>Markanızın<br><em>yeni dönemi başladı.</em></h2>
-      </div>
-      <div class="contact-box">
-        <p>Biraz hayal edelim. Sonra dijitalde kusursuzca inşa edelim.</p>
-        <a class="btn btn-gold" href="https://discord.com/users/1513581635851784414" target="_blank" rel="noopener noreferrer">Discord'dan İletişim <b>↗</b></a>
-        <div class="contact-meta"><span>Yanıt süresi</span><strong>24 saat içinde</strong></div>
-      </div>
-    </section>
-  </main>
+<footer><span class="gold" style="font-family:Cinzel,serif;letter-spacing:3px">KASTENBLOX32</span><span>© 2026 Tüm hakları saklıdır.</span></footer>
 
-  <footer>
-    <a class="brand" href="#ust">KASTENBLOX<span>32</span></a>
-    <p>© 2026 Kastenblox32. Tüm hakları saklıdır.</p>
-    <a href="#ust" class="top">Yukarı Dön ↑</a>
-  </footer>
-
-  <script src="script.js"></script>
+<script>
+const io=new IntersectionObserver(e=>e.forEach(x=>x.isIntersecting&&x.target.classList.add('on')),{threshold:.15});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+</script>
 </body>
 </html>
