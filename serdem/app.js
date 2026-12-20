@@ -9,4 +9,4 @@ const form=document.querySelector('#siparis');
 if(form){form.addEventListener('submit',e=>{e.preventDefault();
  const f=new FormData(form);
  const t=`Merhaba, sipariş/talep iletmek istiyorum.%0AAd: ${encodeURIComponent(f.get('ad'))}%0AÜrün: ${encodeURIComponent(f.get('urun'))}%0AMiktar: ${encodeURIComponent(f.get('miktar'))}%0ANot: ${encodeURIComponent(f.get('not')||'-')}`;
- open('https://wa.me/905539307446?text='+t,'_blank','noopener');});}
+ open('https://wa.me/905079872345?text='+t,'_blank','noopener');});}
